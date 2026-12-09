@@ -25,7 +25,7 @@ Los modelos se presentan como investigación y divulgación, no como servicios p
 
 ## Contacto
 
-- [Instagram: @dianamaya.ia](https://instagram.com/dianamaya.ia)
+- [Instagram: @f_dianamaya](https://instagram.com/f_dianamaya)
 - [LinkedIn](https://linkedin.com/in/diana-maya-fischer-71151343b)
 - Email: fdianamaya@gmail.com
 
